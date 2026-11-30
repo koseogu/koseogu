@@ -23,12 +23,16 @@ Map and data visualization designer. Earth scientist (PhD, ITU Istanbul).
 <a href="https://oguzhankose.com/work/ai-is-the-new-black/"><img src="img/day12.jpg" width="19%" alt="Day 12: AI Is the New Black" title="Day 12: AI Is the New Black"></a>
 <a href="https://oguzhankose.com/work/the-lynx-follows/"><img src="img/day13.jpg" width="19%" alt="Day 13: The Lynx Follows" title="Day 13: The Lynx Follows"></a>
 <a href="https://oguzhankose.com/work/the-pine-empire/"><img src="img/day14.jpg" width="19%" alt="Day 14: The Pine Empire" title="Day 14: The Pine Empire"></a>
-<a href="https://oguzhankose.com/work/lamps-below-the-oceans-last-light/"><img src="img/day17.jpg" width="19%" alt="Day 17: Lamps Below the Ocean's Last Light" title="Day 17: Lamps Below the Ocean's Last Light"></a></p>
+<a href="https://oguzhankose.com/work/where-the-atlantic-is-still-opening/"><img src="img/day15.jpg" width="19%" alt="Day 15: Where the Atlantic is still opening" title="Day 15: Where the Atlantic is still opening"></a>
+</p>
 <p>
+<a href="https://oguzhankose.com/work/lamps-below-the-oceans-last-light/"><img src="img/day17.jpg" width="19%" alt="Day 17: Lamps Below the Ocean's Last Light" title="Day 17: Lamps Below the Ocean's Last Light"></a>
 <a href="https://oguzhankose.com/work/meteorites-lat-lon-null/"><img src="img/day18.jpg" width="19%" alt="Day 18: Meteorites: lat, lon = NULL" title="Day 18: Meteorites: lat, lon = NULL"></a>
 <a href="https://oguzhankose.com/work/too-high-to-smell/"><img src="img/day19.jpg" width="19%" alt="Day 19: Too high to smell" title="Day 19: Too high to smell"></a>
 <a href="https://oguzhankose.com/work/istanbul-rainfall-october-2026/"><img src="img/day20.jpg" width="19%" alt="Day 20: Rainfall over Istanbul, 13-15 October 2026" title="Day 20: Rainfall over Istanbul, 13-15 October 2026"></a>
 <a href="https://oguzhankose.com/work/broadway-at-3-am/"><img src="img/day21.jpg" width="19%" alt="Day 21: Broadway at 3 a.m." title="Day 21: Broadway at 3 a.m."></a>
+</p>
+<p>
 <a href="https://oguzhankose.com/work/the-world-from-150-east/"><img src="img/day22.jpg" width="19%" alt="Day 22: The World from 150°E" title="Day 22: The World from 150°E"></a>
 <a href="https://oguzhankose.com/work/ukraines-grain-corridor/"><img src="img/day24.jpg" width="19%" alt="Day 24: Ukraine's Grain Corridor" title="Day 24: Ukraine's Grain Corridor"></a>
 <a href="https://oguzhankose.com/work/ukraines-grain-corridor-animated/"><img src="img/day27.jpg" width="19%" alt="Day 27: Ukraine's Grain Corridor, Animated" title="Day 27: Ukraine's Grain Corridor, Animated"></a>
