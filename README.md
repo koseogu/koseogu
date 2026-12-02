@@ -1,6 +1,6 @@
 ### Maps and data stories
 
-Map and data visualization designer. Earth scientist (PhD, ITU Istanbul).
+Map and data visualization designer, PhD in Earth Sciences. Spatial analysis and visual stories from data.
 
 **#30DayMapChallenge 2026**
 
